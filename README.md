@@ -1,17 +1,11 @@
-# sorted
+# sorted - an ai powered to-do app
 
-A new Flutter project.
+Sorted is an AI-powered task management application built with Flutter and Supabase, designed to make organizing daily work more intuitive and efficient. The app allows users to add tasks either by typing or through voice input, where spoken commands are converted into text and automatically structured into tasks.
 
-## Getting Started
+Using AI-based classification, tasks are intelligently organized into predefined categories such as Work, Personal, Health, Finance, and Learning, along with assigned priority levels. This reduces manual effort and helps users focus on execution rather than planning.
 
-This project is a starting point for a Flutter application.
+The application features a modern, dark-themed interface with a dashboard that provides an overview of daily progress, including completion percentage, categorized task distribution, and an ongoing task list. A dedicated Tasks tab supports filtering by category and priority, while the Calendar view enables users to manage tasks based on dates. The Profile section offers insights such as productivity streaks, completion rates, and category-wise breakdowns.
 
-A few resources to get you started if this is your first Flutter project:
+Authentication and data management are handled through Supabase, with real-time synchronization powered by a Postgres database. The UI emphasizes a clean and responsive experience, incorporating smooth animations, a bento-style layout, and intuitive interactions like swipe-to-delete.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Sorted aims to combine simplicity, automation, and intelligent assistance to create a more seamless task management experience.
